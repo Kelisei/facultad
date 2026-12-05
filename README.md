@@ -39,7 +39,7 @@ La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?�
 |---|---|
 | FTC | Práctica y teoría |
 | Ingeniería 3 | Prácticas de administración, calidad y auditoría |
-| Sistemas Operativos | Prácticas de módulos, hilos, cgroups, Docker y seguridad |
+| Sistemas Operativos | Prácticas + [resumen cavernícola y PDF](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola) |
 | Deep Learning | Redes neuronales y perceptrones en Python |
 
 ## Por materia
@@ -69,6 +69,7 @@ La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?�
 | Ingeniería de Software 1 | [Ingenieria-de-software-1](https://github.com/Kelisei/Ingenieria-de-software-1) | Prácticas, parciales y material |
 | Introducción a Sistemas Operativos | [ISO](https://github.com/Kelisei/ISO) | Prácticas de shell y ejercicios de parciales |
 | Sistemas Distribuidos | [DSSD](https://github.com/Kelisei/DSSD) | 15 resúmenes en Markdown + PDF compilado |
+| Sistemas Operativos | [4to / SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola) | 8 temas + mapa + correcciones, con PDF |
 
 ### Matemática
 
@@ -85,8 +86,9 @@ La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?�
 
 ---
 
-> ### 📚 Recién ordenado: DSSD
-> **[DSSD](https://github.com/Kelisei/DSSD)** tiene los 15 temas de Sistemas Distribuidos en Markdown, el PDF compilado y un GIF que representa el estado del cluster durante el final.
+> ### 📚 Recién ordenado: DSSD y SO
+> - **[DSSD](https://github.com/Kelisei/DSSD)** tiene los 15 temas de Sistemas Distribuidos en Markdown, el PDF compilado y un GIF que representa el estado del cluster durante el final.
+> - **[SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola)** tiene 8 temas, mapa, correcciones del PDF original y PDF compilado, con un husky que no entiende qué es un namespace.
 
 ## Cómo está armado este índice
 
