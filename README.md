@@ -115,7 +115,7 @@ Repo del año: **[4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-un
 
 ## Índices de todos los repos
 
-Cada repo de materia tiene su `INDICE.md` con contenido, correlativas y vuelta al índice central:
+Cada repo de materia tiene su `INDICE.md` con contenido, correlativas y vuelta al índice central. Las materias dentro de los repos de año también tienen el suyo, enlazado desde el plan:
 
 | Repo | Materia | Índice |
 |---|---|---|
