@@ -70,6 +70,7 @@ La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?�
 | Introducción a Sistemas Operativos | [ISO](https://github.com/Kelisei/ISO) | Prácticas de shell y ejercicios de parciales |
 | Sistemas Distribuidos | [DSSD](https://github.com/Kelisei/DSSD) | 15 resúmenes en Markdown + PDF compilado |
 | Sistemas Operativos | [4to / SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola) | 8 temas + mapa + correcciones, con PDF |
+| Sistemas y Organizaciones | [SyO](https://github.com/Kelisei/SyO) | Organización, TGS, procesos, indicadores, SI y BPM/SOA, con PDF |
 
 ### Matemática
 
@@ -92,11 +93,12 @@ La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?�
 
 ---
 
-> ### 📚 Recién ordenado: DSSD, SO, BD2 y Aspectos Legales
+> ### 📚 Recién ordenado: DSSD, SO, BD2, Aspectos Legales y SyO
 > - **[DSSD](https://github.com/Kelisei/DSSD)** tiene los 15 temas de Sistemas Distribuidos en Markdown, el PDF compilado y un GIF que representa el estado del cluster durante el final.
 > - **[SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola)** tiene 8 temas, mapa, correcciones del PDF original y PDF compilado, con un husky que no entiende qué es un namespace.
 > - **[BD2](https://github.com/Kelisei/bd2/tree/main/resumen_cavernicola)** tiene 9 temas de ORM, JPA, Spring Data, Mongo y Redis, con PDF.
 > - **[Aspectos Legales](https://github.com/Kelisei/Aspectos-Legales)** tiene 10 secciones de contratos, firma digital, datos personales, delitos y peritaje, con PDF.
+> - **[SyO](https://github.com/Kelisei/SyO)** tiene 11 secciones de organización, TGS, procesos, indicadores, reglas, SI y BPM/SOA, con PDF y repaso de examen.
 
 ## Cómo está armado este índice
 
