@@ -4,122 +4,170 @@
 
 <h1 align="center">Facultad · UNLP Informática</h1>
 
-<p align="center">
-  <b>Índice de repos por año y por materia. Todo lo que sobrevivió a los finales, los TPs y los commits de las 4 AM.</b>
-</p>
+<p align="center"><b>Plan 2021 de Licenciatura en Sistemas, ordenado por semestre, con el índice de cada repo.</b></p>
 
-<p align="center">
-  <i>«Ya fue, lo subo así» — yo, antes de este índice.</i>
-</p>
+<p align="center"><i>«¿En qué semestre estaba esto?» — yo, antes de este índice.</i></p>
 
 ---
 
-## ¿Qué es esto?
+## Cómo está armado
 
-El mapa de todos mis repos de la facultad. Están ordenados como los tengo en GitHub: **por año** (los repos que juntan una cursada completa) y **por materia** (los repos de cada materia suelta).
+El índice central ordena las **37 asignaturas** del Plan 2021 por año y semestre. Cada materia con repo tiene su propio `INDICE.md`, que vuelve acá y enlaza sus correlativas. Es una alineación recursiva: **central → repo → central**.
 
-La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?” nunca más.
+<a id="plan-2021"></a>
+## Plan 2021 · Licenciatura en Sistemas
 
-## Por año
+Tabla por año y semestre. El estado **—** significa que todavía no hay repo para esa materia.
 
-### 3er año
+### Primer año
 
-**[3er-anio-unlp](https://github.com/Kelisei/3er-anio-unlp)** — resoluciones y material de todo el año, separado por semestre.
+#### Cursillos de 6 semanas
 
-| Semestre | Materias |
-|---|---|
-| Semestre 1 | CPLP · Ingeniería 2 · Matemática 3 · Objetos 2 |
-| Semestre 2 | Concurrente · Redes |
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `CNE` | Expresión de Problemas y Algoritmos | — | — |
+| `CNC` | Conceptos de Organización de Computadoras | — | — |
+| `CNM` | Matemática 0 | — | — |
 
-### 4to año
+#### 1.º semestre
 
-**[4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-unlp-sistemas)** — notas, prácticas y resoluciones de cuarto año.
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `SI106` | Conceptos de Algoritmos, Datos y Programas | — | CNE |
+| `SI104` | Organización de Computadoras | — | CNC |
+| `SI101` | Matemática 1 | — | CNM |
 
-| Materia | Qué hay |
-|---|---|
-| FTC | Práctica y teoría |
-| Ingeniería 3 | Prácticas de administración, calidad y auditoría |
-| Sistemas Operativos | Prácticas + [resumen cavernícola y PDF](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola) |
-| Deep Learning | Redes neuronales y perceptrones en Python |
+#### 2.º semestre
 
-## Por materia
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `SI107` | Taller de Programación | [UNLP-INFORMATICA](https://github.com/Kelisei/UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones/blob/main/INDICE.md) | SI106 |
+| `SI105` | Arquitectura de Computadoras | — | SI104 |
+| `SI102` | Matemática 2 | — | SI101 |
 
-### Algoritmos y programación
+### Segundo año
 
-| Materia | Repo | Qué vas a encontrar |
+#### 3.º semestre
+
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `SI209` | Fundamentos de Organización de Datos | [FOD](https://github.com/Kelisei/FOD/blob/main/INDICE.md) | SI107 |
+| `SI203` | Algoritmos y Estructuras de Datos | [AyED](https://github.com/Kelisei/AyED/blob/main/INDICE.md) | SI102, SI107 |
+| `SI207` | Seminario de Lenguajes | [Seminario](https://github.com/Kelisei/Seminario-de-lenguajes-Python/blob/main/INDICE.md) | SI107 |
+
+#### 4.º semestre
+
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `SI210` | Diseño de Bases de Datos | [DBD](https://github.com/Kelisei/DBD/blob/main/INDICE.md) | SI209 |
+| `SI202` | Ingeniería de Software 1 | [IS1](https://github.com/Kelisei/Ingenieria-de-software-1/blob/main/INDICE.md) | SI107 |
+| `SI206` | Orientación a Objetos 1 | [OO1](https://github.com/Kelisei/OO1/blob/main/INDICE.md) | SI107 |
+| `SI204` | Introducción a los Sistemas Operativos | [ISO](https://github.com/Kelisei/ISO/blob/main/INDICE.md) | SI107, SI105 |
+| `SI208` | Taller de Lecto-comprensión y Traducción en Inglés | — | — |
+
+### Tercer año
+
+Repo del año: **[3er-anio-unlp](https://github.com/Kelisei/3er-anio-unlp/blob/main/INDICE.md)**
+
+#### 5.º semestre
+
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `SI308` | Matemática 3 | [3er · Mate 3](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Mate3) | SI102 |
+| `SI302` | Ingeniería de Software 2 | [3er · Ingeniería 2](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Ingenieria2) | SI202, SI208 |
+| `SI306` | Conceptos y Paradigmas de Lenguajes de Programación | [3er · CPLP](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/CPLP) | SI203, SI207, SI208 |
+| `SI307` | Orientación a Objetos 2 | [3er · Objetos 2](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Objetos2) | SI206, SI208 |
+
+#### 6.º semestre
+
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `SI304` | Redes y Comunicaciones | [3er · Redes](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes) | SI102, SI204, SI208 |
+| `SI301` | Programación Concurrente | [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Concurrente) | SI204, SI207, SI208 |
+| `SI305` | Proyecto de Software | — | SI210, SI202, SI203, SI206, SI207, SI208 |
+| `S0303` | Bases de Datos 1 | [BD1](https://github.com/Kelisei/BD1/blob/main/INDICE.md) | SI210, SI208 |
+
+### Cuarto año
+
+Repo del año: **[4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-unlp-sistemas/blob/main/INDICE.md)**
+
+#### 7.º semestre
+
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `S0407` | Fundamentos de la Teoría de la Computación | [4to · FTC](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/FTC) | SI308, SI306 |
+| `SI403` | Sistemas Operativos | [4to · SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO) | SI304 |
+| `SI405` | Bases de Datos 2 | [BD2](https://github.com/Kelisei/bd2/blob/main/INDICE.md) | S0303 |
+| `S0406` | Ingeniería de Software 3 | [4to · INGE3](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/INGE3) | SI308, SI202 |
+
+#### 8.º semestre
+
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `S0410` | Sistemas y Organizaciones | [SyO](https://github.com/Kelisei/SyO/blob/main/INDICE.md) | SI210, SI202, SI208 |
+| `SI409` | Matemática 4 | [Mate 4](https://github.com/Kelisei/mate-4-proyecto/blob/main/INDICE.md) | SI308 |
+| `S0408` | Desarrollo de Software en Sistemas Distribuidos | [DSSD](https://github.com/Kelisei/DSSD/blob/main/INDICE.md) | SI301, S0303, SI304 |
+| `—` | Optativa 1 LS | — | — |
+
+### Quinto año
+
+#### 9.º semestre
+
+| Código | Materia | Repo / índice | Correlativas |
+|---|---|---|---|
+| `SI504` | Aspectos Sociales y Profesionales de Informática | — | SI305 |
+| `SI505` | Aspectos Éticos, Sociales y Profesionales Avanzados de Informática | — | SI305 |
+| `—` | Optativa 2 LS | — | — |
+| `0I503` | Tesina de Licenciatura en Sistemas | [tesina](https://github.com/Kelisei/dark-patterns-tesina/blob/main/INDICE.md) | Todos los finales de 1.º y 2.º año + 2 finales más |
+
+## Optativas y materias complementarias
+
+| Materia | Repo | Qué hay |
 |---|---|---|
-| Algoritmos y Estructuras de Datos | [AyED](https://github.com/Kelisei/AyED) | Árboles, heaps, prácticas 1–6 y repasos |
-| Algoritmos de 1er año | [UNLP-INFORMATICA-1erA-o](https://github.com/Kelisei/UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones) | Algoritmos y resoluciones en Pascal |
-| Orientación a Objetos 1 | [OO1](https://github.com/Kelisei/OO1) | Ejercicios de Java, clases y polimorfismo |
-| Seminario de Lenguajes | [Seminario-de-lenguajes-Python](https://github.com/Kelisei/Seminario-de-lenguajes-Python) | Prácticas, teorías y notebooks de Python |
+| Aspectos Legales de la Informática | [Aspectos-Legales](https://github.com/Kelisei/Aspectos-Legales/blob/main/INDICE.md) | 10 secciones + PDF (contratos, firma, datos, delitos, peritaje) |
+| Deep Learning | [4to · deeplearning](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/deeplearning) | Material de redes neuronales dentro del repo de 4.º año |
 
-### Datos
-
-| Materia | Repo | Qué vas a encontrar |
-|---|---|---|
-| Fundamentos de Organización de Datos | [FOD](https://github.com/Kelisei/FOD) | Hashing, prácticas y resúmenes |
-| Bases de Datos 1 | [BD1](https://github.com/Kelisei/BD1) | Práctica 2, SQL y material de estudio |
-| Diseño de Bases de Datos | [DBD](https://github.com/Kelisei/DBD) | Prácticas 2 y 4, modelado y ejercicios |
-| Bases de Datos 2 | [bd2](https://github.com/Kelisei/bd2) | TPs en dos partes, Java + Maven + resumen cavernícola |
-
-### Software y sistemas
-
-| Materia | Repo | Qué vas a encontrar |
-|---|---|---|
-| Ingeniería de Software 1 | [Ingenieria-de-software-1](https://github.com/Kelisei/Ingenieria-de-software-1) | Prácticas, parciales y material |
-| Introducción a Sistemas Operativos | [ISO](https://github.com/Kelisei/ISO) | Prácticas de shell y ejercicios de parciales |
-| Sistemas Distribuidos | [DSSD](https://github.com/Kelisei/DSSD) | 15 resúmenes en Markdown + PDF compilado |
-| Sistemas Operativos | [4to / SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola) | 8 temas + mapa + correcciones, con PDF |
-| Sistemas y Organizaciones | [SyO](https://github.com/Kelisei/SyO) | Organización, TGS, procesos, indicadores, SI y BPM/SOA, con PDF |
-
-### Matemática
-
-| Materia | Repo | Qué vas a encontrar |
-|---|---|---|
-| Matemática 4 | [mate-4-proyecto](https://github.com/Kelisei/mate-4-proyecto) | TP de análisis de datos con `winequality-red.csv` |
-
-### Derecho informático
-
-| Materia | Repo | Qué vas a encontrar |
-|---|---|---|
-| Aspectos Legales de la Informática | [Aspectos-Legales](https://github.com/Kelisei/Aspectos-Legales) | 10 secciones + PDF: contratos, licencias, firma digital, datos, delitos y peritaje |
+> La ubicación de Aspectos Legales como optativa es tentativa: no figura con código propio en el Plan 2021 de Licenciatura en Sistemas.
 
 ## Tesina
 
 | Parte | Repo | Qué hay |
 |---|---|---|
-| Back end / análisis | [dark-patterns-tesina](https://github.com/Kelisei/dark-patterns-tesina) | Detección de dark patterns, benchmarks y modelos |
-| Front end / extensión | [dark-pattern-tesina-front](https://github.com/Kelisei/dark-pattern-tesina-front) | Extensión y sitios de prueba |
+| Back end / análisis | [dark-patterns-tesina](https://github.com/Kelisei/dark-patterns-tesina/blob/main/INDICE.md) | Detección de dark patterns, benchmarks y modelos |
+| Front end / extensión | [dark-pattern-tesina-front](https://github.com/Kelisei/dark-pattern-tesina-front/blob/main/INDICE.md) | Extensión y sitios de prueba |
 
----
+## Índices de todos los repos
 
-> ### 📚 Recién ordenado: DSSD, SO, BD2, Aspectos Legales y SyO
-> - **[DSSD](https://github.com/Kelisei/DSSD)** tiene los 15 temas de Sistemas Distribuidos en Markdown, el PDF compilado y un GIF que representa el estado del cluster durante el final.
-> - **[SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola)** tiene 8 temas, mapa, correcciones del PDF original y PDF compilado, con un husky que no entiende qué es un namespace.
-> - **[BD2](https://github.com/Kelisei/bd2/tree/main/resumen_cavernicola)** tiene 9 temas de ORM, JPA, Spring Data, Mongo y Redis, con PDF.
-> - **[Aspectos Legales](https://github.com/Kelisei/Aspectos-Legales)** tiene 10 secciones de contratos, firma digital, datos personales, delitos y peritaje, con PDF.
-> - **[SyO](https://github.com/Kelisei/SyO)** tiene 11 secciones de organización, TGS, procesos, indicadores, reglas, SI y BPM/SOA, con PDF y repaso de examen.
+Cada repo de materia tiene su `INDICE.md` con contenido, correlativas y vuelta al índice central:
 
-## Cómo está armado este índice
+| Repo | Materia | Índice |
+|---|---|---|
+| [AyED](https://github.com/Kelisei/AyED) | `SI203` · Algoritmos y Estructuras de Datos | [INDICE.md](https://github.com/Kelisei/AyED/blob/main/INDICE.md) |
+| [BD1](https://github.com/Kelisei/BD1) | `S0303` · Bases de Datos 1 | [INDICE.md](https://github.com/Kelisei/BD1/blob/main/INDICE.md) |
+| [bd2](https://github.com/Kelisei/bd2) | `SI405` · Bases de Datos 2 | [INDICE.md](https://github.com/Kelisei/bd2/blob/main/INDICE.md) |
+| [DBD](https://github.com/Kelisei/DBD) | `SI210` · Diseño de Bases de Datos | [INDICE.md](https://github.com/Kelisei/DBD/blob/main/INDICE.md) |
+| [DSSD](https://github.com/Kelisei/DSSD) | `S0408` · Desarrollo de Software en Sistemas Distribuidos | [INDICE.md](https://github.com/Kelisei/DSSD/blob/main/INDICE.md) |
+| [FOD](https://github.com/Kelisei/FOD) | `SI209` · Fundamentos de Organización de Datos | [INDICE.md](https://github.com/Kelisei/FOD/blob/main/INDICE.md) |
+| [Ingenieria-de-software-1](https://github.com/Kelisei/Ingenieria-de-software-1) | `SI202` · Ingeniería de Software 1 | [INDICE.md](https://github.com/Kelisei/Ingenieria-de-software-1/blob/main/INDICE.md) |
+| [ISO](https://github.com/Kelisei/ISO) | `SI204` · Introducción a los Sistemas Operativos | [INDICE.md](https://github.com/Kelisei/ISO/blob/main/INDICE.md) |
+| [OO1](https://github.com/Kelisei/OO1) | `SI206` · Orientación a Objetos 1 | [INDICE.md](https://github.com/Kelisei/OO1/blob/main/INDICE.md) |
+| [Seminario-de-lenguajes-Python](https://github.com/Kelisei/Seminario-de-lenguajes-Python) | `SI207` · Seminario de Lenguajes | [INDICE.md](https://github.com/Kelisei/Seminario-de-lenguajes-Python/blob/main/INDICE.md) |
+| [UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones](https://github.com/Kelisei/UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones) | `SI107` · Taller de Programación | [INDICE.md](https://github.com/Kelisei/UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones/blob/main/INDICE.md) |
+| [mate-4-proyecto](https://github.com/Kelisei/mate-4-proyecto) | `SI409` · Matemática 4 | [INDICE.md](https://github.com/Kelisei/mate-4-proyecto/blob/main/INDICE.md) |
+| [SyO](https://github.com/Kelisei/SyO) | `S0410` · Sistemas y Organizaciones | [INDICE.md](https://github.com/Kelisei/SyO/blob/main/INDICE.md) |
+| [Aspectos-Legales](https://github.com/Kelisei/Aspectos-Legales) | Aspectos Legales de la Informática | [INDICE.md](https://github.com/Kelisei/Aspectos-Legales/blob/main/INDICE.md) |
+| [dark-patterns-tesina](https://github.com/Kelisei/dark-patterns-tesina) | `0I503` · Tesina de Licenciatura en Sistemas | [INDICE.md](https://github.com/Kelisei/dark-patterns-tesina/blob/main/INDICE.md) |
+| [dark-pattern-tesina-front](https://github.com/Kelisei/dark-pattern-tesina-front) | `0I503` · Tesina — front end | [INDICE.md](https://github.com/Kelisei/dark-pattern-tesina-front/blob/main/INDICE.md) |
+| [3er-anio-unlp](https://github.com/Kelisei/3er-anio-unlp) | 3.er año completo | [INDICE.md](https://github.com/Kelisei/3er-anio-unlp/blob/main/INDICE.md) |
+| [4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-unlp-sistemas) | 4.º año completo | [INDICE.md](https://github.com/Kelisei/4to-anio-unlp-sistemas/blob/main/INDICE.md) |
 
-```text
-facultad/
-├── README.md
-└── assets/
-    ├── cat-typing.gif
-    └── math-lady.gif
-```
+## Limpieza
 
-Los repos de materias siguen viviendo en sus propios repositorios; acá solo están los links y el contexto. La limpieza incluyó sacar artefactos de build, caches, entornos virtuales e IDE, y ordenar los READMEs. El historial viejo de Git se conserva (no reescribí historia).
+Los repos se limpiaron de artefactos de build, caches, entornos virtuales e IDE, y se agregó `.gitignore`. El historial viejo de Git se conserva (no se reescribió historia).
 
-## Aviso
-
-Material de estudio, no documentación oficial de la facultad. Puede tener errores, ejercicios incompletos y algún que otro `TODO`. Si encontrás algo roto, mandá un issue o un PR.
 
 <p align="center">
   <img src="assets/math-lady.gif" width="300" alt="Cuando el final es teórico">
 </p>
 
-<p align="center">
-  <sub>Hecho con apuntes, mate y una cantidad discutible de cafeína.</sub>
-</p>
+<p align="center"><sub>Hecho con apuntes, mate y una cantidad discutible de cafeína.</sub></p>
