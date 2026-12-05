@@ -137,11 +137,6 @@ Cada repo de materia tiene su `INDICE.md` con contenido, correlativas y vuelta a
 | [3er-anio-unlp](https://github.com/Kelisei/3er-anio-unlp) | 3.er año completo | [INDICE.md](https://github.com/Kelisei/3er-anio-unlp/blob/main/INDICE.md) |
 | [4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-unlp-sistemas) | 4.º año completo | [INDICE.md](https://github.com/Kelisei/4to-anio-unlp-sistemas/blob/main/INDICE.md) |
 
-## Limpieza
-
-Los repos se limpiaron de artefactos de build, caches, entornos virtuales e IDE, y se agregó `.gitignore`. El historial viejo de Git se conserva (no se reescribió historia).
-
-
 <p align="center">
   <img src="assets/math-lady.gif" width="300" alt="Cuando el final es teórico">
 </p>
