@@ -12,38 +12,20 @@
 
 ## Cómo está armado
 
-El índice central ordena las **37 asignaturas** del Plan 2021 por año y semestre. Cada materia con repo tiene su propio `INDICE.md`, que vuelve acá y enlaza sus correlativas. Es una alineación recursiva: **central → repo → central**.
+El índice central ordena las **23 materias con repo o material publicado** de las 37 del Plan 2021. Las materias sin repo no se listan: quedan afuera para no llenar la tabla de guiones. Cada materia listada tiene su propio `INDICE.md`, que vuelve acá y enlaza sus correlativas. Es una alineación recursiva: **central → repo → central**.
 
 <a id="plan-2021"></a>
 ## Plan 2021 · Licenciatura en Sistemas
 
-Tabla por año y semestre. El estado **—** significa que todavía no hay repo para esa materia.
+Solo aparecen las materias con repo, carpeta o material. Las que no tienen nada publicado quedan afuera.
 
 ### Primer año
-
-#### Cursillos de 6 semanas
-
-| Código | Materia | Repo / índice | Correlativas |
-|---|---|---|---|
-| `CNE` | Expresión de Problemas y Algoritmos | — | — |
-| `CNC` | Conceptos de Organización de Computadoras | — | — |
-| `CNM` | Matemática 0 | — | — |
-
-#### 1.º semestre
-
-| Código | Materia | Repo / índice | Correlativas |
-|---|---|---|---|
-| `SI106` | Conceptos de Algoritmos, Datos y Programas | — | CNE |
-| `SI104` | Organización de Computadoras | — | CNC |
-| `SI101` | Matemática 1 | — | CNM |
 
 #### 2.º semestre
 
 | Código | Materia | Repo / índice | Correlativas |
 |---|---|---|---|
 | `SI107` | Taller de Programación | [UNLP-INFORMATICA](https://github.com/Kelisei/UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones/blob/main/INDICE.md) | SI106 |
-| `SI105` | Arquitectura de Computadoras | — | SI104 |
-| `SI102` | Matemática 2 | — | SI101 |
 
 ### Segundo año
 
@@ -63,7 +45,6 @@ Tabla por año y semestre. El estado **—** significa que todavía no hay repo 
 | `SI202` | Ingeniería de Software 1 | [IS1](https://github.com/Kelisei/Ingenieria-de-software-1/blob/main/INDICE.md) | SI107 |
 | `SI206` | Orientación a Objetos 1 | [OO1](https://github.com/Kelisei/OO1/blob/main/INDICE.md) | SI107 |
 | `SI204` | Introducción a los Sistemas Operativos | [ISO](https://github.com/Kelisei/ISO/blob/main/INDICE.md) | SI107, SI105 |
-| `SI208` | Taller de Lecto-comprensión y Traducción en Inglés | — | — |
 
 ### Tercer año
 
@@ -84,7 +65,6 @@ Repo del año: **[3er-anio-unlp](https://github.com/Kelisei/3er-anio-unlp/blob/m
 |---|---|---|---|
 | `SI304` | Redes y Comunicaciones | [3er · Redes](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes) | SI102, SI204, SI208 |
 | `SI301` | Programación Concurrente | [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Concurrente) | SI204, SI207, SI208 |
-| `SI305` | Proyecto de Software | — | SI210, SI202, SI203, SI206, SI207, SI208 |
 | `S0303` | Bases de Datos 1 | [BD1](https://github.com/Kelisei/BD1/blob/main/INDICE.md) | SI210, SI208 |
 
 ### Cuarto año
@@ -107,7 +87,6 @@ Repo del año: **[4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-un
 | `S0410` | Sistemas y Organizaciones | [SyO](https://github.com/Kelisei/SyO/blob/main/INDICE.md) | SI210, SI202, SI208 |
 | `SI409` | Matemática 4 | [Mate 4](https://github.com/Kelisei/mate-4-proyecto/blob/main/INDICE.md) | SI308 |
 | `S0408` | Desarrollo de Software en Sistemas Distribuidos | [DSSD](https://github.com/Kelisei/DSSD/blob/main/INDICE.md) | SI301, S0303, SI304 |
-| `—` | Optativa 1 LS | — | — |
 
 ### Quinto año
 
@@ -115,9 +94,6 @@ Repo del año: **[4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-un
 
 | Código | Materia | Repo / índice | Correlativas |
 |---|---|---|---|
-| `SI504` | Aspectos Sociales y Profesionales de Informática | — | SI305 |
-| `SI505` | Aspectos Éticos, Sociales y Profesionales Avanzados de Informática | — | SI305 |
-| `—` | Optativa 2 LS | — | — |
 | `0I503` | Tesina de Licenciatura en Sistemas | [tesina](https://github.com/Kelisei/dark-patterns-tesina/blob/main/INDICE.md) | Todos los finales de 1.º y 2.º año + 2 finales más |
 
 ## Optativas y materias complementarias
