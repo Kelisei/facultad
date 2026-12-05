@@ -12,7 +12,7 @@
 
 ## Cómo está armado
 
-El índice central ordena las **23 materias con repo o material publicado** de las 37 del Plan 2021. Las materias sin repo no se listan: quedan afuera para no llenar la tabla de guiones. Cada materia listada tiene su propio `INDICE.md`, que vuelve acá y enlaza sus correlativas. Es una alineación recursiva: **central → repo → central**.
+El índice central ordena las **24 materias con repo o material publicado** de las 37 del Plan 2021. Las materias sin repo no se listan: quedan afuera para no llenar la tabla de guiones. Cada materia listada tiene su propio `INDICE.md`, que vuelve acá y enlaza sus correlativas. Es una alineación recursiva: **central → repo → central**.
 
 <a id="plan-2021"></a>
 ## Plan 2021 · Licenciatura en Sistemas
@@ -54,17 +54,18 @@ Repo del año: **[3er-anio-unlp](https://github.com/Kelisei/3er-anio-unlp/blob/m
 
 | Código | Materia | Repo / índice | Correlativas |
 |---|---|---|---|
-| `SI308` | Matemática 3 | [3er · Mate 3](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Mate3) | SI102 |
-| `SI302` | Ingeniería de Software 2 | [3er · Ingeniería 2](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Ingenieria2) | SI202, SI208 |
-| `SI306` | Conceptos y Paradigmas de Lenguajes de Programación | [3er · CPLP](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/CPLP) | SI203, SI207, SI208 |
-| `SI307` | Orientación a Objetos 2 | [3er · Objetos 2](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Objetos2) | SI206, SI208 |
+| `SI308` | Matemática 3 | [3er · Mate 3](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Mate3/INDICE.md) | SI102 |
+| `SI302` | Ingeniería de Software 2 | [3er · Ingeniería 2](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Ingenieria2/INDICE.md) | SI202, SI208 |
+| `SI306` | Conceptos y Paradigmas de Lenguajes de Programación | [3er · CPLP](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/CPLP/INDICE.md) | SI203, SI207, SI208 |
+| `SI307` | Orientación a Objetos 2 | [3er · Objetos 2](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Objetos2/INDICE.md) | SI206, SI208 |
 
 #### 6.º semestre
 
 | Código | Materia | Repo / índice | Correlativas |
 |---|---|---|---|
-| `SI304` | Redes y Comunicaciones | [3er · Redes](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes) | SI102, SI204, SI208 |
-| `SI301` | Programación Concurrente | [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Concurrente) | SI204, SI207, SI208 |
+| `SI304` | Redes y Comunicaciones | [3er · Redes](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/Redes/INDICE.md) | SI102, SI204, SI208 |
+| `SI301` | Programación Concurrente | [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/Concurrente/INDICE.md) | SI204, SI207, SI208 |
+| `SI305` | Proyecto de Software | [3er · Proyecto](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/ProyectoDeSoftware/INDICE.md) | SI210, SI202, SI203, SI206, SI207, SI208 |
 | `S0303` | Bases de Datos 1 | [BD1](https://github.com/Kelisei/BD1/blob/main/INDICE.md) | SI210, SI208 |
 
 ### Cuarto año
@@ -75,10 +76,10 @@ Repo del año: **[4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-un
 
 | Código | Materia | Repo / índice | Correlativas |
 |---|---|---|---|
-| `S0407` | Fundamentos de la Teoría de la Computación | [4to · FTC](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/FTC) | SI308, SI306 |
-| `SI403` | Sistemas Operativos | [4to · SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO) | SI304 |
+| `S0407` | Fundamentos de la Teoría de la Computación | [4to · FTC](https://github.com/Kelisei/4to-anio-unlp-sistemas/blob/main/FTC/INDICE.md) | SI308, SI306 |
+| `SI403` | Sistemas Operativos | [4to · SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/blob/main/SO/INDICE.md) | SI304 |
 | `SI405` | Bases de Datos 2 | [BD2](https://github.com/Kelisei/bd2/blob/main/INDICE.md) | S0303 |
-| `S0406` | Ingeniería de Software 3 | [4to · INGE3](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/INGE3) | SI308, SI202 |
+| `S0406` | Ingeniería de Software 3 | [4to · INGE3](https://github.com/Kelisei/4to-anio-unlp-sistemas/blob/main/INGE3/INDICE.md) | SI308, SI202 |
 
 #### 8.º semestre
 
@@ -101,7 +102,7 @@ Repo del año: **[4to-anio-unlp-sistemas](https://github.com/Kelisei/4to-anio-un
 | Materia | Repo | Qué hay |
 |---|---|---|
 | Aspectos Legales de la Informática | [Aspectos-Legales](https://github.com/Kelisei/Aspectos-Legales/blob/main/INDICE.md) | 10 secciones + PDF (contratos, firma, datos, delitos, peritaje) |
-| Deep Learning | [4to · deeplearning](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/deeplearning) | Material de redes neuronales dentro del repo de 4.º año |
+| Deep Learning | [4to · deeplearning](https://github.com/Kelisei/4to-anio-unlp-sistemas/blob/main/deeplearning/INDICE.md) | Material de redes neuronales dentro del repo de 4.º año |
 
 > La ubicación de Aspectos Legales como optativa es tentativa: no figura con código propio en el Plan 2021 de Licenciatura en Sistemas.
 
