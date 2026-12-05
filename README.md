@@ -60,7 +60,7 @@ La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?�
 | Fundamentos de Organización de Datos | [FOD](https://github.com/Kelisei/FOD) | Hashing, prácticas y resúmenes |
 | Bases de Datos 1 | [BD1](https://github.com/Kelisei/BD1) | Práctica 2, SQL y material de estudio |
 | Diseño de Bases de Datos | [DBD](https://github.com/Kelisei/DBD) | Prácticas 2 y 4, modelado y ejercicios |
-| Bases de Datos 2 | [bd2](https://github.com/Kelisei/bd2) | TPs en dos partes, Java + Maven |
+| Bases de Datos 2 | [bd2](https://github.com/Kelisei/bd2) | TPs en dos partes, Java + Maven + resumen cavernícola |
 
 ### Software y sistemas
 
@@ -77,6 +77,12 @@ La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?�
 |---|---|---|
 | Matemática 4 | [mate-4-proyecto](https://github.com/Kelisei/mate-4-proyecto) | TP de análisis de datos con `winequality-red.csv` |
 
+### Derecho informático
+
+| Materia | Repo | Qué vas a encontrar |
+|---|---|---|
+| Aspectos Legales de la Informática | [Aspectos-Legales](https://github.com/Kelisei/Aspectos-Legales) | 10 secciones + PDF: contratos, licencias, firma digital, datos, delitos y peritaje |
+
 ## Tesina
 
 | Parte | Repo | Qué hay |
@@ -86,9 +92,11 @@ La idea es no volver a preguntarme “¿en cuál carpeta estaba el TP de bases?�
 
 ---
 
-> ### 📚 Recién ordenado: DSSD y SO
+> ### 📚 Recién ordenado: DSSD, SO, BD2 y Aspectos Legales
 > - **[DSSD](https://github.com/Kelisei/DSSD)** tiene los 15 temas de Sistemas Distribuidos en Markdown, el PDF compilado y un GIF que representa el estado del cluster durante el final.
 > - **[SO](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/SO/resumen_cavernicola)** tiene 8 temas, mapa, correcciones del PDF original y PDF compilado, con un husky que no entiende qué es un namespace.
+> - **[BD2](https://github.com/Kelisei/bd2/tree/main/resumen_cavernicola)** tiene 9 temas de ORM, JPA, Spring Data, Mongo y Redis, con PDF.
+> - **[Aspectos Legales](https://github.com/Kelisei/Aspectos-Legales)** tiene 10 secciones de contratos, firma digital, datos personales, delitos y peritaje, con PDF.
 
 ## Cómo está armado este índice
 
